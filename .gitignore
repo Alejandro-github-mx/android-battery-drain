@@ -1,0 +1,24 @@
+# Environments and cache
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data: raw files downloaded from Kaggle; intermediate files rebuilt by the notebooks
+02_data/*
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+
+# Others
+_freeze/
+analysis_files/
+.Rhistory
+.directory
+
+# Quarto
+/.quarto/
+_site/
+
+# System
+.DS_Store
