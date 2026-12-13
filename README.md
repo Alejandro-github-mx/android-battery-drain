@@ -3,6 +3,7 @@
 **Research Question:** "What explains battery drain: the device, the Android version, or how it is used?"
 
 **Data:** GreenHub Farmer from Kaggle, published by the authors: https://www.kaggle.com/datasets/hmatalonga/greenhub-farmer
+Downloaded: 2026-12-11
 
 **Main Result:**
 
